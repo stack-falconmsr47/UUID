@@ -65,7 +65,7 @@
     </ItemGroup>-->
 
     <ItemGroup>
-        <None Include="..\README.MD">
+        <None Include="README.MD">
             <Pack>True</Pack>
             <PackagePath></PackagePath>
         </None>
